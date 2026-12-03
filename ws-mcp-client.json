@@ -1,0 +1,17 @@
+{
+  "client_name": "ws-p2-research-client",
+  "grant_types": [
+    "client_credentials",
+    "urn:ietf:params:oauth:grant-type:token-exchange",
+    "authorization_code",
+    "refresh_token"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile email api:read api:write tools:execute discovery:read agents:delegate decision:classify personas:manage accountdetailed:read transactions:read investments:read offline_access",
+  "redirect_uris": [
+    "https://example.com/callback"
+  ],
+  "response_types": [
+    "code"
+  ]
+}
